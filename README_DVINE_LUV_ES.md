@@ -1,11 +1,17 @@
 # D+VINE [LUV] — Traducción al inglés y español
 
-Traducción no oficial y gratuita al **inglés** y **español latinoamericano** de **D+VINE [LUV]** para **Sega Dreamcast**, presentada por **Gyasuke & Wakabayashy Workshop**.
+[English](README.md)
 
-La traducción se distribuye mediante un **parcheador HTML sin conexión para Android y PC**. **No se incluye el juego.** Debes disponer de tus propios archivos japoneses originales de Dreamcast.
+Traducción no oficial y gratuita al **inglés** y **español latinoamericano** de **D+VINE [LUV]** para **Sega Dreamcast**, presentada por **Gyasuke**.
 
-**Versión actual:** 0.7.0 V63 — experimental y acumulativa  
-**Actualizado:** 20 de noviembre de 2026  
+**Proyecto asistido por IA:** Este proyecto utiliza inteligencia artificial (IA) en la traducción, la revisión editorial y terminológica, la modificación del juego y el desarrollo de herramientas. Se informa del uso de IA por transparencia. La traducción continúa en revisión, y las pruebas y comentarios de la comunidad ayudan a identificar y corregir errores.
+
+La traducción se distribuye mediante un **parcheador HTML sin conexión para Android y PC** y un paquete alternativo para PC. **No se incluye el juego.** Debes disponer de tus propios archivos japoneses originales de Dreamcast.
+
+**Versión:** 0.7.0 (V63)  
+**Lanzamiento:** beta pública experimental y acumulativa  
+**Edición compatible:** edición japonesa original de Sega Dreamcast  
+**README actualizado:** 20 de noviembre de 2026  
 **Idiomas del juego:** inglés y español latinoamericano  
 **Interfaz del juego:** inglés en la versión EN y español latinoamericano en la ES, cuando se trate de texto editable  
 **Texto integrado en gráficos:** inglés en ambas versiones
@@ -14,7 +20,20 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión para An
 
 **D+VINE [LUV]** es un RPG de acción con elementos de novela visual. Sigue a **Hyde**, un joven aventurero que explora unas ruinas misteriosas cerca de **Arvil**. La exploración de mazmorras, los combates contra monstruos, la mejora del equipo y los encuentros con los habitantes de la ciudad permiten descubrir poco a poco los secretos de ese mundo.
 
-## Cambios de V63
+## Qué incluye
+
+- Historia, narraciones y diálogos traducidos al inglés y al español latinoamericano.
+- Nombres, menús, mensajes del sistema, objetos y descripciones, magia y equipo traducidos, todavía sujetos a revisión editorial.
+- **Gráficos traducidos únicamente al inglés**, compartidos por ambas versiones, incluidos los de Configuración y los rótulos de ubicaciones.
+- Corrección de la alineación de opciones en los menús, incluido el menú del Gremio de Aventureros con sus cinco opciones separadas.
+- Revisión de nombres que aparecen en cajas de contacto de personajes y se almacenan en varios recursos del juego.
+- Corrección del **valor de integridad de ITEM.DAT** que impedía causar daño a los enemigos al traducir los textos de los objetos.
+- Parcheador HTML independiente con interfaz bilingüe y selector de idioma del juego por separado.
+- **Aplicación sin conexión:** los archivos se procesan en tu dispositivo y no se envían a ningún servidor.
+
+**Distinción entre idiomas:** el idioma de la interfaz del parcheador y el idioma de la traducción del juego son dos opciones diferentes. Los textos editables de la interfaz del juego corresponden a la versión EN o ES elegida. El texto dibujado dentro de recursos gráficos se mantiene en inglés en ambas versiones.
+
+## Novedades de 0.7.0 (V63)
 
 - Reflow corregido en **36 registros ingleses y 36 españoles** que contienen pausas y otros controles especiales del guion.
 - Corregido el desbordamiento narrativo de Sakura reportado en **SCN366**, donde una palabra se partía entre dos líneas.
@@ -24,23 +43,10 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión para An
 
 **Importante:** V63 **no** completa la auditoría global del reflow. Se identificaron más de 800 segmentos con posibles problemas en los dos idiomas. Son **casos de riesgo por investigar, no 800 errores visuales confirmados**.
 
-## Contenido incluido
-
-- Historia, narraciones y diálogos traducidos al inglés y al español latinoamericano.
-- Nombres, menús, mensajes del sistema, objetos y descripciones, magia y equipo traducidos, todavía sujetos a revisión editorial.
-- **Gráficos traducidos únicamente al inglés**, compartidos por ambas versiones, incluidos los de Configuración y los rótulos de ubicaciones.
-- Corrección de la alineación de opciones en los menús, incluido el menú del Gremio de Aventureros con sus cinco opciones separadas.
-- Revisión de nombres que aparecen en cajas de contacto de personajes y se almacenan en varios recursos del juego.
-- Corrección del **valor de integridad de ITEM.DAT** que impedía causar daño a los enemigos al traducir los textos de los objetos.
-- Parcheador HTML independiente con el logo de **Gyasuke & Wakabayashy Workshop**, interfaz bilingüe y selector de idioma del juego por separado.
-- **Aplicación sin conexión:** los archivos se procesan en tu dispositivo y no se envían a ningún servidor.
-
-**Distinción entre idiomas:** el idioma de la interfaz del parcheador y el idioma de la traducción del juego son dos opciones diferentes. Los textos editables de la interfaz del juego corresponden a la versión EN o ES elegida. El texto dibujado dentro de recursos gráficos se mantiene en inglés en ambas versiones.
-
 ## Instalación
 
 1. **Haz una copia de seguridad** de los archivos japoneses originales y de tus partidas guardadas.
-2. Descarga `DVINE_LUV_0.7.0 PARCHEADOR_ANDROID_PC_V63.html` y ábrelo en un navegador actualizado de **Android o PC**. No necesita internet.
+2. Descarga `DVINE_LUV_PARCHEADOR_ANDROID_PC_V63.html` y ábrelo en un navegador actualizado de **Android o PC**. No necesita internet.
 3. Selecciona el archivo original y sin modificaciones **`track03.bin`** de tu juego japonés de Dreamcast **v1.002**, procedente del conjunto de pistas `.gdi`.
 4. Elige el **idioma de la interfaz del parcheador** (Español o English). Esto **no** cambia el idioma del juego.
 5. Elige el **idioma de la traducción**: español latinoamericano o inglés.
@@ -56,9 +62,11 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión para An
 
 ### Android y archivos grandes
 
-El archivo de salida ocupa aproximadamente **1,19 GB**. Asegúrate de tener espacio libre suficiente y un navegador capaz de manejar archivos grandes. Mantén abierta la pestaña durante el proceso. En Android, usa el enlace de descarga al finalizar; si el navegador no consigue completar la operación, utiliza el paquete de PC.
+El archivo de salida ocupa aproximadamente **1,19 GB**. Asegúrate de tener espacio libre suficiente y un navegador capaz de manejar archivos grandes. Mantén abierta la pestaña durante el proceso. En Android, usa el enlace de descarga al finalizar.
 
-## Pruebas y estado del proyecto
+La salida debe guardarse en una ruta distinta de la del original. El paquete de PC no incluye el juego.
+
+## Compatibilidad y pruebas
 
 **V63 es una versión experimental de pruebas, no un lanzamiento definitivo completamente revisado dentro del juego.**
 
@@ -92,11 +100,13 @@ Haz una copia de seguridad de tu partida antes de investigar. **No adjuntes copi
 
 ## Créditos
 
-- **Proyecto, traducción, modificaciones técnicas y presentación del parche:** Gyasuke & Wakabayashy Workshop.
+**Presentación y coordinación del proyecto:** Gyasuke.
+
+- **Pruebas y comentarios:** gracias a los testers de la comunidad que han reportado problemas de combate, textos sin traducir, errores gráficos y desbordamientos de diálogos.
 
 Gracias a todas las personas que ayudan a mejorar las versiones inglesa y española mediante sus pruebas y reportes detallados.
 
-## Aviso legal y distribución
+## Distribución
 
 Esta es una **traducción no oficial, gratuita y sin fines comerciales**. No está afiliada, patrocinada ni respaldada por los desarrolladores, distribuidores o titulares de derechos del juego. El juego original, los personajes, las ilustraciones, la música y las marcas pertenecen a sus respectivos propietarios.
 

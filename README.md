@@ -1,11 +1,17 @@
 # D+VINE [LUV] — English & Spanish Fan Translation
 
-An unofficial, free English and Latin American Spanish fan translation of **D+VINE [LUV]** for the **Sega Dreamcast**, presented by **Gyasuke & Wakabayashy Workshop**.
+[Español](README_DVINE_LUV_ES.md)
 
-The translation is distributed through an **offline HTML patcher for Android and PC**. **The game itself is not included.** You must provide your own clean Japanese Dreamcast game files.
+An unofficial, free English and Latin American Spanish fan translation of **D+VINE [LUV]** for the **Sega Dreamcast**, presented by **Gyasuke**.
 
-**Current build:** 0.7.0 V63 — experimental, cumulative  
-**Updated:** November 20, 2026  
+**AI-assisted project:** This project makes use of artificial intelligence (AI) in translation, editorial and terminology review, ROM hacking, and tool development. The use of AI is disclosed for transparency. The translation remains under review, and community testing and feedback help identify and correct errors.
+
+The translation is distributed through an **offline HTML patcher for Android and PC** and a separate PC patching package. **The game itself is not included.** You must provide your own clean Japanese Dreamcast game files.
+
+**Version:** 0.7.0 (V63)  
+**Release:** Public experimental, cumulative beta  
+**Supported edition:** Original Japanese Sega Dreamcast release  
+**README updated:** November 20, 2026  
 **Game languages:** English and Latin American Spanish  
 **Game interface:** English in the EN version; Latin American Spanish in the ES version, where editable text is available  
 **Text embedded in graphics:** English in both versions
@@ -13,16 +19,6 @@ The translation is distributed through an **offline HTML patcher for Android and
 ## About the game
 
 **D+VINE [LUV]** is an action RPG with visual novel elements. It follows **Hyde**, a young adventurer exploring the mysterious ruins near **Arvil**. Dungeon exploration, monster battles, equipment upgrades, and encounters with the town's inhabitants gradually reveal more about the world and its secrets.
-
-## Changes in V63
-
-- Corrected word wrapping in **36 English and 36 Spanish story records** containing timing or other special script controls.
-- Fixed the reported Sakura narration overflow in **SCN366**, where the game split a word across two lines.
-- Preserved the original pause, color, and script commands, without adding unverified dialogue-page sequences.
-- Retained V62's dialogue presentation changes, including removal of decorative opening/closing quotation marks and broader line-layout revisions.
-- Retained all previous fixes to character labels, translated menus, English graphics, and combat.
-
-**Important:** V63 does **not** finish the global line-layout audit. More than 800 potentially problematic timed-text segments were identified across both languages; these are **risks to investigate, not 800 confirmed visual defects**.
 
 ## What's included
 
@@ -32,15 +28,25 @@ The translation is distributed through an **offline HTML patcher for Android and
 - Revised in-game menu choice alignment, including the Adventurers' Guild menu with five separate options.
 - Revised character/contact labels sourced from multiple game resources.
 - A fix for the **ITEM.DAT integrity value**, which previously prevented the player from damaging enemies when item text was modified.
-- A standalone HTML patcher with the **Gyasuke & Wakabayashy Workshop** logo, a bilingual patcher interface, and a separate choice of game language.
+- A standalone HTML patcher with a bilingual patcher interface, and a separate choice of game language.
 - **Offline patching:** game files are processed on your device, not uploaded to a server.
 
 **Language distinction:** The patcher's display language and the translation applied to the game are separate choices. Editable in-game interface text follows the selected EN/ES translation. Text drawn into graphical assets remains in English in both variants.
 
+## What's new in 0.7.0 (V63)
+
+- Corrected word wrapping in **36 English and 36 Spanish story records** containing timing or other special script controls.
+- Fixed the reported Sakura narration overflow in **SCN366**, where the game split a word across two lines.
+- Preserved the original pause, color, and script commands, without adding unverified dialogue-page sequences.
+- Retained V62's dialogue presentation changes, including removal of decorative opening/closing quotation marks and broader line-layout revisions.
+- Retained all previous fixes to character labels, translated menus, English graphics, and combat.
+
+**Important:** V63 does **not** finish the global line-layout audit. More than 800 potentially problematic timed-text segments were identified across both languages; these are **risks to investigate, not 800 confirmed visual defects**.
+
 ## Installation
 
 1. **Back up** your clean Japanese game files and any existing save data.
-2. Obtain `DVINE_LUV_0.7.0 PARCHEADOR_ANDROID_PC_V63.html` and open it in a current browser on **Android or PC**. An internet connection is not required.
+2. Obtain `DVINE_LUV_PARCHEADOR_ANDROID_PC_V63.html` and open it in a current browser on **Android or PC**. An internet connection is not required.
 3. Select the original, unmodified Japanese Dreamcast **v1.002** `track03.bin` from your own `.gdi` disc set.
 4. Choose the **patcher interface language** (English or Español). This does **not** change the language of the game.
 5. Choose the **game translation**: English or Español latinoamericano.
@@ -56,17 +62,16 @@ The translation is distributed through an **offline HTML patcher for Android and
 
 ### Android and large-file handling
 
-The output is approximately **1.19 GB**. Make sure your device has enough free storage and your browser can handle a file this large. Keep the browser tab open while processing. On Android, use the generated download link once the patch has finished; if your browser cannot complete the operation, use the PC package.
-
-## Testing and project status
+The output is approximately **1.19 GB**. Make sure your device has enough free storage and your browser can handle a file this large. Keep the browser tab open while processing. On Android, use the generated download link once the patch has finished.
+## Compatibility and testing
 
 **V63 is an experimental test build, not a final, fully playtested release.**
 
 ### Confirmed gameplay results
 
-- Verified in **Flycast** that the fix introduced in V57 restores damage dealt to enemies while keeping translated item data.
-- Confirmed that the edited Configuration and inn-name graphics display correctly and that combat remained functional in those tests.
-- Confirmed that the **five choices in the Adventurers' Guild menu** display separately after the V60 menu-alignment correction.
+- The user verified in **Flycast** that the fix introduced in V57 restores damage dealt to enemies while keeping translated item data.
+- The user confirmed that the edited Configuration and inn-name graphics display correctly and that combat remained functional in those tests.
+- The user confirmed that the **five choices in the Adventurers' Guild menu** display separately after the V60 menu-alignment correction.
 
 ### Current-build validation
 
@@ -92,11 +97,13 @@ Back up your save before investigating. **Do not send copyrighted game dumps wit
 
 ## Credits
 
-- **Project, translation work, technical modifications, and patch presentation:** Gyasuke & Wakabayashy Workshop.
+**Project presentation and coordination:** Gyasuke.
+
+- **Testing and feedback:** Thanks to the community testers who have reported combat issues, untranslated text, graphical problems, and dialogue overflows.
 
 Thank you to everyone helping improve the English and Spanish versions through testing and detailed reports.
 
-## Legal notice and distribution
+## Distribution
 
 This is an **unofficial, free, non-commercial fan translation**. It is not affiliated with, sponsored by, or endorsed by the game's developer, publisher, or any rights holder. The original game, characters, artwork, music, and trademarks remain the property of their respective owners.
 
