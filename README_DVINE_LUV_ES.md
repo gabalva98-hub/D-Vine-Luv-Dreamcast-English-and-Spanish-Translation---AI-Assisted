@@ -62,7 +62,16 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión para An
 
 ### Android y archivos grandes
 
-El archivo de salida ocupa aproximadamente **1,19 GB**. Asegúrate de tener espacio libre suficiente y un navegador capaz de manejar archivos grandes. Mantén abierta la pestaña durante el proceso. En Android, usa el enlace de descarga al finalizar.
+El archivo de salida ocupa aproximadamente **1,19 GB**. Asegúrate de tener espacio libre suficiente y un navegador capaz de manejar archivos grandes. Mantén abierta la pestaña durante el proceso. En Android, usa el enlace de descarga al finalizar; si el navegador no consigue completar la operación, utiliza el paquete de PC.
+
+### Parcheador alternativo para PC
+
+El paquete `DVINE_LUV_PARCHE_PC_V63.zip` contiene un parcheador por línea de comandos para **Python 3.8 o posterior**. Extrae el ZIP y ejecuta uno de estos comandos, adaptando las rutas:
+
+```bash
+python aplicar_parche_v63.py --track /ruta/al/original/track03.bin --mode en_v63_full --output /ruta/de/salida/track03.bin
+python aplicar_parche_v63.py --track /ruta/al/original/track03.bin --mode es_v63_full --output /ruta/de/salida/track03.bin
+```
 
 La salida debe guardarse en una ruta distinta de la del original. El paquete de PC no incluye el juego.
 
