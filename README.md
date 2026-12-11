@@ -62,7 +62,19 @@ The translation is distributed through an **offline HTML patcher for Android and
 
 ### Android and large-file handling
 
-The output is approximately **1.19 GB**. Make sure your device has enough free storage and your browser can handle a file this large. Keep the browser tab open while processing. On Android, use the generated download link once the patch has finished.
+The output is approximately **1.19 GB**. Make sure your device has enough free storage and your browser can handle a file this large. Keep the browser tab open while processing. On Android, use the generated download link once the patch has finished; if your browser cannot complete the operation, use the PC package.
+
+### Alternative PC patcher
+
+The `DVINE_LUV_PARCHE_PC_V63.zip` package includes a command-line patcher for **Python 3.8 or newer**. Extract the ZIP and run one of the following commands, changing the paths as appropriate:
+
+```bash
+python aplicar_parche_v63.py --track /path/to/original/track03.bin --mode en_v63_full --output /path/to/output/track03.bin
+python aplicar_parche_v63.py --track /path/to/original/track03.bin --mode es_v63_full --output /path/to/output/track03.bin
+```
+
+Always choose an output path different from the original file. The PC package does not contain the original game.
+
 ## Compatibility and testing
 
 **V63 is an experimental test build, not a final, fully playtested release.**
