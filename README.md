@@ -8,6 +8,8 @@ An unofficial, free English and Latin American Spanish fan translation of **D+VI
 
 The translation is distributed through an **offline HTML patcher for Android and PC** and a separate PC patching package. **The game itself is not included.** You must provide your own clean Japanese Dreamcast game files.
 
+**IMPORTANT — Browser compatibility:** The HTML patcher may not work correctly in some browsers, such as **Brave**. To avoid patching issues, the latest version of **Microsoft Edge or Google Chrome** is strongly recommended.
+
 **Version:** 0.7.0 (V63)  
 **Release:** Public experimental, cumulative beta  
 **Supported edition:** Original Japanese Sega Dreamcast release  
