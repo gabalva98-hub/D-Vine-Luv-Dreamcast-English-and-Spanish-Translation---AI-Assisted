@@ -8,6 +8,8 @@ Traducción no oficial y gratuita al **inglés** y **español latinoamericano** 
 
 La traducción se distribuye mediante un **parcheador HTML sin conexión para Android y PC** y un paquete alternativo para PC. **No se incluye el juego.** Debes disponer de tus propios archivos japoneses originales de Dreamcast.
 
+**IMPORTANTE — Compatibilidad del navegador:** El parcheador HTML puede no funcionar correctamente en algunos navegadores, como **Brave**. Para evitar problemas durante la aplicación del parche, se recomienda expresamente usar la versión más reciente de **Microsoft Edge o Google Chrome**.
+
 **Versión:** 0.7.0 (V63)  
 **Lanzamiento:** beta pública experimental y acumulativa  
 **Edición compatible:** edición japonesa original de Sega Dreamcast  
