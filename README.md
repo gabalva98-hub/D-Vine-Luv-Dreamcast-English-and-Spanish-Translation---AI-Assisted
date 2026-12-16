@@ -1,5 +1,9 @@
 # D+VINE [LUV] — English & Spanish Fan Translation
 
+[All project updates](https://github.com/gabalva98-hub/My-projects-status)
+
+**0.7.0 (V63)** produces a translated `track03.bin`. Keep a backup of the original track before replacing it.
+
 [Español](README_DVINE_LUV_ES.md)
 
 An unofficial, free English and Latin American Spanish fan translation of **D+VINE [LUV]** for the **Sega Dreamcast**, presented by **Gyasuke**.
