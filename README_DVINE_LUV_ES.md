@@ -1,5 +1,9 @@
 # D+VINE [LUV] — Traducción al inglés y español
 
+[Estado de todos los proyectos](https://github.com/gabalva98-hub/My-projects-status)
+
+**0.7.0 (V63)** genera un archivo `track03.bin` traducido. Conserva una copia de la pista original antes de reemplazarla.
+
 [English](README.md)
 
 Traducción no oficial y gratuita al **inglés** y **español latinoamericano** de **D+VINE [LUV]** para **Sega Dreamcast**, presentada por **Gyasuke**.
